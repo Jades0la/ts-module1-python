@@ -1,11 +1,11 @@
 def main():
-    Greeting = input("How do you normally greet someone in your culture? ")
+    Greeting = input("How do you normally greet someone in your culture? ").strip()
     award(Greeting)
 
 def award(words:str):
-    if words.lower().startswith("hello"):
+    if words.startswith("hello"):
         print("$0")
-    elif words.lower().startswith("h"):
+    elif words.startswith("h"):
         print("$20")
     else:
         print("$100")
